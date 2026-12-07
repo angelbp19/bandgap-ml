@@ -19,6 +19,7 @@ with lab-measured band gaps.
 |---|---|
 | Baseline (always predict the average) | 1.17 |
 | Random forest | 0.45 |
+| Two-stage (classifier + regressor) | 0.38 |
 
 ## Limitations
 The model only sees the chemical formula, not the crystal structure,
